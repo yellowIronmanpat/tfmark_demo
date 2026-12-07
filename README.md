@@ -1,9 +1,9 @@
-# TFMark Audio Demo
+# MCMark Audio Demo
 
 **[Listen to the demo](https://yellowironmanpat.github.io/tfmark_demo/)**
 
-Audio examples for *TFMark: A Robust Speech Watermarking Method via Time–Frequency Mechanism*.
-Six matched utterances compare Original, AudioSeal, TimbreWatermarking, WavMark, and TFMark (30 WAV files). These samples demonstrate audio quality before attacks.
+Audio examples for *MCMark: A Robust Speech Watermarking Method via Multichannel Embedding*.
+Six matched utterances compare Original, AudioSeal, TimbreWatermarking, WavMark, and MCMark (30 WAV files). These samples demonstrate audio quality before attacks.
 
 ## Files and updates
 
@@ -15,6 +15,6 @@ Edit these files and push to `main`; GitHub Pages publishes from the repository 
 
 ## Credits
 
-Speech: [LibriSpeech test-clean](https://www.openslr.org/12), prepared by Vassil Panayotov with Daniel Povey from LibriVox recordings, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Watermarked versions were generated for this demo; TimbreWatermarking and TFMark inputs were resampled to 22.05 kHz. No attacks or separate loudness normalization were applied.
+Speech: [LibriSpeech test-clean](https://www.openslr.org/12), prepared by Vassil Panayotov with Daniel Povey from LibriVox recordings, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Watermarked versions were generated for this demo; TimbreWatermarking and MCMark inputs were resampled to 22.05 kHz. No attacks or separate loudness normalization were applied.
 
 Baselines: [AudioSeal](https://github.com/facebookresearch/audioseal), [TimbreWatermarking](https://github.com/TimbreWatermarking/TimbreWatermarking), and [WavMark](https://github.com/wavmark/wavmark).
